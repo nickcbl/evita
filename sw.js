@@ -1,6 +1,6 @@
 // Service worker: guarda o app para funcionar sem internet.
 // Ao publicar uma versão nova do index.html, aumente o número em VERSAO.
-const VERSAO = 'corretor-v1';
+const VERSAO = 'corretor-v2';
 const ARQUIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {
